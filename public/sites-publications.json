@@ -35,6 +35,17 @@
     },
     {
       "id": null,
+      "doi": "10.1155/sci5/1988107",
+      "title": "Perception of Dental Faculty Regarding Development of Preclinical Endodontic Simulation Curriculum for Undergraduate Dental Students in Pakistan.",
+      "authors": "Naveed Manji S, Imtiaz M, Ehsan S, Mehmood K, Ahmad S, Zaheer N, Iqbal S, Ali S",
+      "venue": "Scientifica",
+      "vol": "Vol. 2026, No. 1",
+      "year": 2026,
+      "section": "journal",
+      "type": "journal-article"
+    },
+    {
+      "id": null,
       "doi": "10.1371/journal.pone.0344971",
       "title": "A robust multi-location evaluation of a machine learning framework for wind power forecasting.",
       "authors": "Ali U, Sufyan M, Ali S, Ahmad M, Rehman Khan SU, Raza N, Sultana J, Habib MA",
@@ -57,16 +68,27 @@
     },
     {
       "id": null,
-      "doi": "10.1007/s40808-020-00780-3",
-      "title": "Streamflow forecasting by modeling the rainfall–streamflow relationship using artificial neural networks.",
-      "authors": "Ali S, Shahbaz M",
-      "venue": "Modeling Earth Systems and Environment",
-      "vol": "Vol. 6, No. 3, pp. 1645-1656",
-      "year": 2020,
-      "section": "journal",
-      "type": "journal-article"
+      "doi": "10.1007/978-3-032-12996-3_17",
+      "title": "Hybrid Kernel SVM and Boosting Approaches for Accurate Autism Spectrum Disorder Screening.",
+      "authors": "Ali U, Shahid S, Misbah, Ali S, Aslam S, Mustafa K",
+      "venue": "Lecture Notes in Networks and Systems",
+      "vol": "pp. 178-187",
+      "year": 2026,
+      "section": "conference",
+      "type": "book-chapter"
+    },
+    {
+      "id": null,
+      "doi": "10.5220/0007949902960303",
+      "title": "Classification of Alzheimer’s Disease using Machine Learning Techniques.",
+      "authors": "Shahbaz M, Ali S, Guergachi A, Niazi A, Umer A",
+      "venue": "Proceedings of the 8th International Conference on Data Science, Technology and Applications",
+      "vol": "pp. 296-303",
+      "year": 2019,
+      "section": "conference",
+      "type": "proceedings-article"
     }
   ],
   "source": "https://sites.google.com/view/alishahzad/publications",
-  "last_updated": "2026-11-30T19:07:01Z"
+  "last_updated": "2026-12-02T02:19:47Z"
 }
