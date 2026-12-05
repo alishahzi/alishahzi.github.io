@@ -3,13 +3,13 @@ import { personal } from "../data/content";
 
 const SOCIAL = [
   { label: "Scholar",      href: "https://scholar.google.com/citations?user=n3XO81UAAAAJ&hl=en",             color: "#06b6d4", icon: "GS" },
-  { label: "ORCID",        href: "https://orcid.org/0000-0002-0608-9515",                                    color: "#a6ce39", icon: "iD" },
+  { label: "GitHub",       href: "https://github.com/alishahzi",                                             color: "#e5e7eb", icon: "GH" },
   { label: "LinkedIn",     href: "https://linkedin.com/in/alishahzi",                                        color: "#3b82f6", icon: "in" },
   { label: "ResearchGate", href: "https://www.researchgate.net/profile/Shahzad-Ali-56",                      color: "#00ccbb", icon: "RG" },
 ];
 
 const TAGS = [
-  "Graph Machine Learning","Graph Neural Networks","Multimodal Neuroimaging","Neurodegenerative Diseases","Alzheimer's Disease","Medical Imaging AI","Digital Health","Interpretable AI",
+  "Graph Machine Learning","Graph Neural Networks","Brain Connectomics","Individualized Brain Networks","Multimodal Neuroimaging","Neurodegenerative Diseases","Alzheimer's Disease","Uncertainty & Calibration","Explainable AI","Medical Imaging AI","Digital Health",
 ];
 
 export default function Hero() {
