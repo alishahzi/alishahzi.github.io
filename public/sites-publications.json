@@ -76,19 +76,8 @@
       "year": 2025,
       "section": "journal",
       "type": "journal-article"
-    },
-    {
-      "id": null,
-      "doi": "10.32604/cmc.2025.058724",
-      "title": "An AI-Enabled Framework for Transparency and Interpretability in Cardiovascular Disease Risk Prediction.",
-      "authors": "Kiran I, Ali S, ur Rehman Khan S, Alhussein M, Aslam S, Aurangzeb K",
-      "venue": "Computers, Materials &amp; Continua",
-      "vol": "Vol. 82, No. 3, pp. 5057-5078",
-      "year": 2025,
-      "section": "journal",
-      "type": "journal-article"
     }
   ],
   "source": "https://sites.google.com/view/alishahzad/publications",
-  "last_updated": "2026-12-09T20:52:29Z"
+  "last_updated": "2026-12-10T22:35:47Z"
 }
