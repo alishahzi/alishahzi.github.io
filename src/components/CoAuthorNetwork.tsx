@@ -33,6 +33,16 @@ const GROUP_COLOR: Record<Affiliation["group"], string> = {
   "other":            "#cbd5e1",
 };
 
+// Supervisor markers — an amber ring is drawn around these nodes so viewers can
+// spot the people who formally supervised Shahzad's research. Cluster fill stays
+// the same (so cluster identity is preserved) — only the stroke changes.
+const SUPERVISOR_IDS = new Set<string>([
+  "garbarino-s",   // PhD supervisor — Prof. Sara Garbarino, IRCCS San Martino / LISCOMP
+  "pardini-m",     // PhD clinical supervisor — Prof. Matteo Pardini, IRCCS San Martino
+  "shahbaz-m",     // MSc supervisor — Prof. Muhammad Shahbaz, UET Lahore
+]);
+const SUPERVISOR_COLOR = "#fbbf24"; // amber-400
+
 const GROUP_LABEL: Record<Affiliation["group"], string> = {
   "italy-genoa":      "Italy · LISCOMP / MIDA / IRCCS San Martino",
   "italy-bologna":    "Italy · UniBo",
@@ -416,6 +426,18 @@ export default function CoAuthorNetwork() {
                         <animate attributeName="opacity" values="0.8;0;0.8" dur="2s" repeatCount="indefinite" />
                       </circle>
                     )}
+                    {/* Supervisor marker — a steady amber ring sits just outside
+                        the node fill for the three people who supervised Shahzad. */}
+                    {SUPERVISOR_IDS.has(n.id) && (
+                      <circle
+                        r={radius * hoverScale + 3.5}
+                        fill="none"
+                        stroke={SUPERVISOR_COLOR}
+                        strokeWidth={1.6}
+                        opacity={0.95}
+                        style={{ filter: `drop-shadow(0 0 6px ${SUPERVISOR_COLOR}aa)` }}
+                      />
+                    )}
                     <circle
                       r={radius * hoverScale}
                       fill={fill}
@@ -491,6 +513,20 @@ export default function CoAuthorNetwork() {
                 {GROUP_LABEL[g]}
               </span>
             ))}
+            <span
+              className="flex items-center gap-1.5 text-[11px]"
+              style={{ color: "rgba(203,213,225,.82)" }}
+            >
+              <span
+                className="w-2.5 h-2.5 rounded-full inline-block"
+                style={{
+                  background: "transparent",
+                  border: `1.5px solid ${SUPERVISOR_COLOR}`,
+                  boxShadow: `0 0 6px ${SUPERVISOR_COLOR}aa`,
+                }}
+              />
+              Supervisor (PhD / MSc)
+            </span>
           </div>
         </div>
 
