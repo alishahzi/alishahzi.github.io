@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
 import { publications } from "../data/content";
-import ScholarMetrics from "./ScholarMetrics";
 
 interface SitesPub {
   doi: string;
@@ -189,7 +188,7 @@ function AbstractsSec({pubs}:{pubs:AbstractPub[]}){
 }
 
 export default function Publications(){
-  const { jp, sc, autoCount, lastSynced } = useMergedPublications();
+  const { jp, sc } = useMergedPublications();
   const ab = ((publications as { abstracts?: AbstractPub[] }).abstracts) || [];
   const total = jp.length + sc.length + ab.length;
 
@@ -203,20 +202,6 @@ export default function Publications(){
           <p className="text-sm max-w-md mx-auto mb-3" style={{color:"#64748b"}}>
             {total} peer-reviewed works across international journals, conferences, and accepted abstracts.
           </p>
-          {lastSynced && (
-            <p className="text-[10px] mb-5 flex items-center justify-center gap-1.5" style={{color:"rgba(148,163,184,.55)"}}>
-              <span className="relative inline-flex w-1.5 h-1.5">
-                <span className="absolute inline-flex w-full h-full rounded-full" style={{background:"#10b981", animation:"pubsPing 2s cubic-bezier(0,0,.2,1) infinite", opacity:0.65}}/>
-                <span className="relative inline-flex rounded-full w-1.5 h-1.5" style={{background:"#10b981"}}/>
-              </span>
-              Auto-synced daily from{" "}
-              <a href="https://sites.google.com/view/alishahzad/publications" target="_blank" rel="noopener noreferrer" style={{color:"#67e8f9"}} className="hover:brightness-125">
-                Google Sites
-              </a>
-              {autoCount > 0 && <span style={{color:"rgba(148,163,184,.4)"}}>· {autoCount} entr{autoCount===1?"y":"ies"} fetched automatically</span>}
-            </p>
-          )}
-          <style>{`@keyframes pubsPing { 0%{transform:scale(1);opacity:.65} 75%,100%{transform:scale(2.6);opacity:0} }`}</style>
           <div className="flex flex-wrap justify-center gap-4">
             {[
               {n:jp.length, l:"Journal Articles",        c:"#06b6d4", bg:"rgba(6,182,212,.1)",  bo:"rgba(6,182,212,.3)"},
@@ -231,9 +216,6 @@ export default function Publications(){
             ))}
           </div>
         </div>
-
-        {/* Scholar citation metrics card (auto-updated daily) */}
-        <ScholarMetrics />
 
         <Sec title="Journal Articles"   pubs={jp}/>
         <Sec title="Conference Papers"  pubs={sc}/>
