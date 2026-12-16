@@ -57,16 +57,16 @@
     },
     {
       "id": null,
-      "doi": "10.3389/fnimg.2026.1746464",
-      "title": "A systematic study on the integration of MRI connectivity metrics for Alzheimer's diagnosis, staging, and cognitive decline prediction.",
-      "authors": "Ali S, Kreshpa W, Rosso N, Piana M, Roccatagliata L, Cirone A, Luigi L, Campi C, Pardini M, Garbarino S",
-      "venue": "Frontiers in Neuroimaging",
-      "vol": "Vol. 5",
-      "year": 2026,
+      "doi": "10.3389/fnins.2025.1623141",
+      "title": "Graph neural networks in Alzheimer's disease diagnosis: a review of unimodal and multimodal advances.",
+      "authors": "Ali S, Piana M, Pardini M, Garbarino S",
+      "venue": "Frontiers in Neuroscience",
+      "vol": "Vol. 19",
+      "year": 2025,
       "section": "journal",
       "type": "journal-article"
     }
   ],
   "source": "https://sites.google.com/view/alishahzad/publications",
-  "last_updated": "2026-12-16T02:17:23Z"
+  "last_updated": "2026-12-16T17:11:03Z"
 }
