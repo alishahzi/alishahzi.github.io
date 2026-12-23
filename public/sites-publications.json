@@ -35,6 +35,17 @@
     },
     {
       "id": null,
+      "doi": "10.1155/sci5/1988107",
+      "title": "Perception of Dental Faculty Regarding Development of Preclinical Endodontic Simulation Curriculum for Undergraduate Dental Students in Pakistan.",
+      "authors": "Naveed Manji S, Imtiaz M, Ehsan S, Mehmood K, Ahmad S, Zaheer N, Iqbal S, Ali S",
+      "venue": "Scientifica",
+      "vol": "Vol. 2026, No. 1",
+      "year": 2026,
+      "section": "journal",
+      "type": "journal-article"
+    },
+    {
+      "id": null,
       "doi": "10.1371/journal.pone.0344971",
       "title": "A robust multi-location evaluation of a machine learning framework for wind power forecasting.",
       "authors": "Ali U, Sufyan M, Ali S, Ahmad M, Rehman Khan SU, Raza N, Sultana J, Habib MA",
@@ -46,60 +57,16 @@
     },
     {
       "id": null,
-      "doi": "10.3389/fnimg.2026.1746464",
-      "title": "A systematic study on the integration of MRI connectivity metrics for Alzheimer's diagnosis, staging, and cognitive decline prediction.",
-      "authors": "Ali S, Kreshpa W, Rosso N, Piana M, Roccatagliata L, Cirone A, Luigi L, Campi C, Pardini M, Garbarino S",
-      "venue": "Frontiers in Neuroimaging",
-      "vol": "Vol. 5",
-      "year": 2026,
-      "section": "journal",
-      "type": "journal-article"
-    },
-    {
-      "id": null,
-      "doi": "10.1111/aej.12983",
-      "title": "Evaluation of Post‐Endodontic Pain Reduction Using Intracanal Cryotherapy in Symptomatic Apical Periodontitis.",
-      "authors": "Bashir AF, Jatala UW, Fareed MA, Sheryar S, Chattha SA, Khan SR, Ahmad S, Iqbal S, Zafar MS, Ali S",
-      "venue": "Australian Endodontic Journal",
-      "vol": "Vol. 51, No. 3, pp. 677-683",
+      "doi": "10.3389/fnins.2025.1623141",
+      "title": "Graph neural networks in Alzheimer's disease diagnosis: a review of unimodal and multimodal advances.",
+      "authors": "Ali S, Piana M, Pardini M, Garbarino S",
+      "venue": "Frontiers in Neuroscience",
+      "vol": "Vol. 19",
       "year": 2025,
       "section": "journal",
       "type": "journal-article"
-    },
-    {
-      "id": null,
-      "doi": "10.1007/978-3-032-12996-3_17",
-      "title": "Hybrid Kernel SVM and Boosting Approaches for Accurate Autism Spectrum Disorder Screening.",
-      "authors": "Ali U, Shahid S, Misbah, Ali S, Aslam S, Mustafa K",
-      "venue": "Lecture Notes in Networks and Systems",
-      "vol": "pp. 178-187",
-      "year": 2026,
-      "section": "conference",
-      "type": "book-chapter"
-    },
-    {
-      "id": null,
-      "doi": "10.1007/978-3-032-13003-7_22",
-      "title": "Socioeconomic Indicator-Based Crime Prediction in Pakistan Using Machine Learning Techniques.",
-      "authors": "Ali U, Hussain T, Akbar MM, Ali S, Sajid",
-      "venue": "Lecture Notes in Networks and Systems",
-      "vol": "pp. 225-235",
-      "year": 2026,
-      "section": "conference",
-      "type": "book-chapter"
-    },
-    {
-      "id": null,
-      "doi": "10.1109/icosst48232.2019.9044042",
-      "title": "Entropy-Based Feature Selection Classification Approach for Detecting Phishing Websites.",
-      "authors": "Ali S, Shahbaz M, Jamil K",
-      "venue": "2019 13th International Conference on Open Source Systems and Technologies (ICOSST)",
-      "vol": "pp. 1-6",
-      "year": 2019,
-      "section": "conference",
-      "type": "proceedings-article"
     }
   ],
   "source": "https://sites.google.com/view/alishahzad/publications",
-  "last_updated": "2026-12-22T13:56:53Z"
+  "last_updated": "2026-12-23T13:44:02Z"
 }
