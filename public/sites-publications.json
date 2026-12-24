@@ -35,23 +35,34 @@
     },
     {
       "id": null,
-      "doi": "10.1155/sci5/1988107",
-      "title": "Perception of Dental Faculty Regarding Development of Preclinical Endodontic Simulation Curriculum for Undergraduate Dental Students in Pakistan.",
-      "authors": "Naveed Manji S, Imtiaz M, Ehsan S, Mehmood K, Ahmad S, Zaheer N, Iqbal S, Ali S",
-      "venue": "Scientifica",
-      "vol": "Vol. 2026, No. 1",
-      "year": 2026,
-      "section": "journal",
-      "type": "journal-article"
-    },
-    {
-      "id": null,
       "doi": "10.1371/journal.pone.0344971",
       "title": "A robust multi-location evaluation of a machine learning framework for wind power forecasting.",
       "authors": "Ali U, Sufyan M, Ali S, Ahmad M, Rehman Khan SU, Raza N, Sultana J, Habib MA",
       "venue": "PLOS One",
       "vol": "Vol. 21, No. 4, pp. e0344971",
       "year": 2026,
+      "section": "journal",
+      "type": "journal-article"
+    },
+    {
+      "id": null,
+      "doi": "10.3389/fnimg.2026.1746464",
+      "title": "A systematic study on the integration of MRI connectivity metrics for Alzheimer's diagnosis, staging, and cognitive decline prediction.",
+      "authors": "Ali S, Kreshpa W, Rosso N, Piana M, Roccatagliata L, Cirone A, Luigi L, Campi C, Pardini M, Garbarino S",
+      "venue": "Frontiers in Neuroimaging",
+      "vol": "Vol. 5",
+      "year": 2026,
+      "section": "journal",
+      "type": "journal-article"
+    },
+    {
+      "id": null,
+      "doi": "10.1111/aej.12983",
+      "title": "Evaluation of Post‐Endodontic Pain Reduction Using Intracanal Cryotherapy in Symptomatic Apical Periodontitis.",
+      "authors": "Bashir AF, Jatala UW, Fareed MA, Sheryar S, Chattha SA, Khan SR, Ahmad S, Iqbal S, Zafar MS, Ali S",
+      "venue": "Australian Endodontic Journal",
+      "vol": "Vol. 51, No. 3, pp. 677-683",
+      "year": 2025,
       "section": "journal",
       "type": "journal-article"
     },
@@ -68,5 +79,5 @@
     }
   ],
   "source": "https://sites.google.com/view/alishahzad/publications",
-  "last_updated": "2026-12-23T13:44:02Z"
+  "last_updated": "2026-12-24T13:48:39Z"
 }
