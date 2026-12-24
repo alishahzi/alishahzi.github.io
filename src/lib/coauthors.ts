@@ -109,10 +109,13 @@ export const AFFILIATIONS: Record<string, Affiliation> = {
   niazi:        { org: "UET Lahore (CSE)",                    city: "Lahore", country: "Pakistan", lat: 31.58, lon: 74.34, group: "pakistan-lahore" },
   umer:         { org: "UET Lahore (CSE)",                    city: "Lahore", country: "Pakistan", lat: 31.58, lon: 74.34, group: "pakistan-lahore" },
   jamil:        { org: "UET Lahore (CSE)",                    city: "Lahore", country: "Pakistan", lat: 31.58, lon: 74.34, group: "pakistan-lahore" },
+  zahid:        { org: "UET Lahore (CSE) · UE Lahore",        city: "Lahore", country: "Pakistan", lat: 31.58, lon: 74.34, group: "pakistan-lahore" },
+  hayat:        { org: "UET Lahore (CSE)",                    city: "Lahore", country: "Pakistan", lat: 31.58, lon: 74.34, group: "pakistan-lahore" },
 
   // — King Saud University (Riyadh, Saudi Arabia) ───────────────────────────
   alhussein:    { org: "King Saud University",                city: "Riyadh", country: "Saudi Arabia", lat: 24.71, lon: 46.68, group: "saudi-arabia" },
   aurangzeb:    { org: "King Saud University",                city: "Riyadh", country: "Saudi Arabia", lat: 24.71, lon: 46.68, group: "saudi-arabia" },
+  yafoz:        { org: "King Abdul Aziz University",          city: "Jeddah", country: "Saudi Arabia", lat: 21.49, lon: 39.19, group: "saudi-arabia" },
 
   // — COMSATS / Pakistan general ────────────────────────────────────────────
   // Surname-only fallback for any Aslam not matched by the surname-initial keys below
