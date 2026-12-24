@@ -36,7 +36,7 @@ My research focuses on Graph Neural Networks (GNNs) and multimodal learning for 
 };
 
 export const stats = [
-  { value: '12',  label: 'Journal Articles',          sublabel: 'Frontiers · PLOS · JAHA · Wiley · Elsevier · Springer · CMC · JCCP' },
+  { value: '13',  label: 'Journal Articles',          sublabel: 'Frontiers · PLOS · JAHA · Wiley · Elsevier · Springer · CMC · JCCP' },
   { value: '7',   label: 'Conference Papers',         sublabel: 'IEEE · Springer LNCS · MLCN/MICCAI · SciTePress' },
   { value: '13+', label: 'Professional Certifications', sublabel: 'Coursera · IBM · Microsoft' },
   { value: '7+',  label: 'Years Research & Teaching',  sublabel: 'Italy · UK · Pakistan' },
@@ -245,6 +245,15 @@ export const education = [
 // ─────────────────────────────────────────────────────────────────────────────
 export const publications = {
   journalsPublished: [
+    {
+      id: 'J13',
+      authors: 'Zahid HM, Hayat MF, Yafoz A, Ali S, Aslam S',
+      title: 'A Lightweight Prototypical Learning Framework for Explainable and Uncertainty-Aware Fine-Grained Cotton Leaf Disorder Identification.',
+      venue: 'Computers, Materials & Continua',
+      vol: '90(2): 38',
+      year: 2026,
+      doi: '10.32604/cmc.2026.082806',
+    },
     {
       id: 'J12',
       authors: 'Zahid A, Aleem B, Ahmad S, Khan M, Anwar MA, Aziz HR, Majid M, Ali S, Iqbal S',
