@@ -65,8 +65,30 @@
       "year": 2026,
       "section": "journal",
       "type": "journal-article"
+    },
+    {
+      "id": null,
+      "doi": "10.32604/cmc.2025.058724",
+      "title": "An AI-Enabled Framework for Transparency and Interpretability in Cardiovascular Disease Risk Prediction.",
+      "authors": "Kiran I, Ali S, ur Rehman Khan S, Alhussein M, Aslam S, Aurangzeb K",
+      "venue": "Computers, Materials &amp; Continua",
+      "vol": "Vol. 82, No. 3, pp. 5057-5078",
+      "year": 2025,
+      "section": "journal",
+      "type": "journal-article"
+    },
+    {
+      "id": null,
+      "doi": "10.1007/s40808-020-00780-3",
+      "title": "Streamflow forecasting by modeling the rainfall–streamflow relationship using artificial neural networks.",
+      "authors": "Ali S, Shahbaz M",
+      "venue": "Modeling Earth Systems and Environment",
+      "vol": "Vol. 6, No. 3, pp. 1645-1656",
+      "year": 2020,
+      "section": "journal",
+      "type": "journal-article"
     }
   ],
   "source": "https://sites.google.com/view/alishahzad/publications",
-  "last_updated": "2026-12-25T13:41:50Z"
+  "last_updated": "2026-12-26T12:58:20Z"
 }
