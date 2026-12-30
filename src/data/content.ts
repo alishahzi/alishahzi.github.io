@@ -36,7 +36,7 @@ My research focuses on Graph Neural Networks (GNNs) and multimodal learning for 
 };
 
 export const stats = [
-  { value: '13',  label: 'Journal Articles',          sublabel: 'Frontiers · PLOS · JAHA · Wiley · Elsevier · Springer · CMC · JCCP' },
+  { value: '14',  label: 'Journal Articles',          sublabel: 'Frontiers · PLOS · JAHA · Wiley · Elsevier · Springer · CMC · JCCP · BSPC' },
   { value: '7',   label: 'Conference Papers',         sublabel: 'IEEE · Springer LNCS · MLCN/MICCAI · SciTePress' },
   { value: '13+', label: 'Professional Certifications', sublabel: 'Coursera · IBM · Microsoft' },
   { value: '7+',  label: 'Years Research & Teaching',  sublabel: 'Italy · UK · Pakistan' },
@@ -245,6 +245,14 @@ export const education = [
 // ─────────────────────────────────────────────────────────────────────────────
 export const publications = {
   journalsPublished: [
+    {
+      id: 'J14',
+      authors: 'Ali S, Zahid HM',
+      title: 'Explainable Multiplex Connectomes for Amyloid Prediction: Network Signatures and Predictive Value.',
+      venue: 'Biomedical Signal Processing and Control (Elsevier)',
+      year: 2026,
+      note: 'Accepted — in press.',
+    },
     {
       id: 'J13',
       authors: 'Zahid HM, Hayat MF, Yafoz A, Ali S, Aslam S',
